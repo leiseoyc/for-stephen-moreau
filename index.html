@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08030a"><title>For Stephen Moreau ♡</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#07040a}body{min-height:100svh;overflow:hidden;color:#ffe5f2}
+.garden{position:relative;width:min(100%,760px);height:100svh;min-height:600px;margin:auto;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#320c25 0%,#08040c 60%,#030308 100%)}
+.bouquet{position:absolute;inset:8% 0 12%;display:flex;align-items:flex-end;justify-content:center;gap:1%;padding:0 4%}
+.flower{width:33%;height:82%;transform-origin:50% 100%;animation:sway 5.8s ease-in-out infinite}
+.flower:nth-child(1){height:68%;animation-duration:5.1s;animation-delay:-1.8s}
+.flower:nth-child(2){height:94%;animation-duration:6.4s;animation-delay:-.5s}
+.flower:nth-child(3){height:77%;animation-duration:5.5s;animation-delay:-2.3s}
+.flower svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 10px #b91b68)}
+.bloom{transform-origin:100px 115px;animation:head 3.7s ease-in-out infinite}
+.flower:nth-child(2) .bloom{animation-delay:-1s;animation-duration:4.4s}
+.flower:nth-child(3) .bloom{animation-delay:-2s;animation-duration:3.4s}
+.stem{fill:none;stroke:#367d43;stroke-width:5;stroke-linecap:round}
+.leaf{fill:#24623a;stroke:#65a34e;stroke-width:1.4}
+.petal{fill:url(#pink);stroke:#ff9acb;stroke-width:1.5}
+.back{fill:url(#back)}
+.stamen{stroke:#e8b64f;stroke-width:2.8;stroke-linecap:round}
+.dot{fill:#ffd56b}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 12px 4px #ff70b8;animation:twinkle 2.7s infinite}
+.s1{top:18%;left:15%}.s2{top:27%;right:14%;animation-delay:.8s}.s3{top:59%;left:22%;animation-delay:1.4s}.s4{top:68%;right:20%;animation-delay:.4s}
+.falling{position:absolute;top:-8%;width:14px;height:21px;border-radius:90% 10% 90% 10%;background:linear-gradient(135deg,#ffd1e7,#c3176b);box-shadow:0 0 8px #f34a9d;animation:fall linear infinite}
+.f1{left:12%;animation-duration:13s;animation-delay:-3s}.f2{left:36%;animation-duration:16s;animation-delay:-10s}.f3{left:68%;animation-duration:14s;animation-delay:-6s}.f4{left:89%;animation-duration:17s;animation-delay:-2s}
+.words{position:absolute;z-index:4;bottom:6%;left:5%;right:5%;text-align:center;text-shadow:0 0 14px #ff4da4,0 2px 10px #000;animation:fade 2s both}
+.words strong{font:italic clamp(25px,6vw,46px) Georgia,serif;color:#ffe5f2}
+.words small{display:block;margin-top:10px;font:italic 15px Georgia,serif;color:#ffc5df;letter-spacing:.08em}
+@keyframes sway{0%,100%{transform:rotate(-3.5deg) translateX(-3px)}50%{transform:rotate(3.5deg) translateX(4px)}}
+@keyframes head{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(2deg)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.4)}}
+@keyframes fall{to{transform:translate(55px,115vh) rotate(480deg)}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.bouquet{inset:11% -2% 17%;gap:0}.flower{width:35%}.words{bottom:7%}}
+@media(prefers-reduced-motion:reduce){.flower,.bloom,.spark,.falling,.words{animation:none}}
+</style></head><body>
+<main class="garden">
+<i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+<div class="bouquet">
+
+<div class="flower"><svg viewBox="0 0 200 520" role="img" aria-label="Pink lily swaying in the breeze">
+<defs><radialGradient id="pink" cx="48%" cy="32%" r="75%"><stop stop-color="#ffc2e2"/><stop offset=".5" stop-color="#f04498"/><stop offset="1" stop-color="#94104f"/></radialGradient>
+<linearGradient id="back" x2="0" y2="1"><stop stop-color="#ff9dce"/><stop offset="1" stop-color="#a4145a"/></linearGradient></defs>
+<path class="stem" d="M100 505 C92 380 110 255 100 112"/>
+<path class="leaf" d="M98 365 C42 318 18 333 18 345 C45 381 75 386 98 365Z"/>
+<path class="leaf" d="M103 300 C145 245 179 257 181 270 C163 306 132 319 103 300Z"/>
+<g class="bloom">
+<path class="petal back" d="M100 115 C52 80 39 28 68 9 C91 16 101 63 100 115Z"/>
+<path class="petal back" d="M100 115 C149 80 163 28 133 9 C110 16 99 63 100 115Z"/>
+<path class="petal" d="M100 112 C43 126 3 95 15 65 C42 49 78 78 100 112Z"/>
+<path class="petal" d="M100 112 C157 126 197 95 185 65 C158 49 122 78 100 112Z"/>
+<path class="petal" d="M100 111 C65 155 69 194 99 201 C123 181 119 143 100 111Z"/>
+<path class="petal" d="M100 111 C135 155 131 194 101 201 C77 181 81 143 100 111Z"/>
+<path class="petal" d="M100 110 C81 63 87 21 100 13 C115 25 119 65 100 110Z"/>
+<path class="stamen" d="M98 113 L65 71 M100 113 L85 57 M102 113 L119 57 M103 113 L137 72"/>
+<circle class="dot" cx="65" cy="71" r="4"/><circle class="dot" cx="85" cy="57" r="4"/><circle class="dot" cx="119" cy="57" r="4"/><circle class="dot" cx="137" cy="72" r="4"/>
+</g></svg></div>
+<div class="flower"><svg viewBox="0 0 200 520" role="img" aria-label="Pink lily swaying in the breeze">
+<defs><radialGradient id="pink" cx="48%" cy="32%" r="75%"><stop stop-color="#ffc2e2"/><stop offset=".5" stop-color="#f04498"/><stop offset="1" stop-color="#94104f"/></radialGradient>
+<linearGradient id="back" x2="0" y2="1"><stop stop-color="#ff9dce"/><stop offset="1" stop-color="#a4145a"/></linearGradient></defs>
+<path class="stem" d="M100 505 C96 380 107 255 100 112"/>
+<path class="leaf" d="M98 365 C42 318 18 333 18 345 C45 381 75 386 98 365Z"/>
+<path class="leaf" d="M103 300 C145 245 179 257 181 270 C163 306 132 319 103 300Z"/>
+<g class="bloom">
+<path class="petal back" d="M100 115 C52 80 39 28 68 9 C91 16 101 63 100 115Z"/>
+<path class="petal back" d="M100 115 C149 80 163 28 133 9 C110 16 99 63 100 115Z"/>
+<path class="petal" d="M100 112 C43 126 3 95 15 65 C42 49 78 78 100 112Z"/>
+<path class="petal" d="M100 112 C157 126 197 95 185 65 C158 49 122 78 100 112Z"/>
+<path class="petal" d="M100 111 C65 155 69 194 99 201 C123 181 119 143 100 111Z"/>
+<path class="petal" d="M100 111 C135 155 131 194 101 201 C77 181 81 143 100 111Z"/>
+<path class="petal" d="M100 110 C81 63 87 21 100 13 C115 25 119 65 100 110Z"/>
+<path class="stamen" d="M98 113 L65 71 M100 113 L85 57 M102 113 L119 57 M103 113 L137 72"/>
+<circle class="dot" cx="65" cy="71" r="4"/><circle class="dot" cx="85" cy="57" r="4"/><circle class="dot" cx="119" cy="57" r="4"/><circle class="dot" cx="137" cy="72" r="4"/>
+</g></svg></div>
+<div class="flower"><svg viewBox="0 0 200 520" role="img" aria-label="Pink lily swaying in the breeze">
+<defs><radialGradient id="pink" cx="48%" cy="32%" r="75%"><stop stop-color="#ffc2e2"/><stop offset=".5" stop-color="#f04498"/><stop offset="1" stop-color="#94104f"/></radialGradient>
+<linearGradient id="back" x2="0" y2="1"><stop stop-color="#ff9dce"/><stop offset="1" stop-color="#a4145a"/></linearGradient></defs>
+<path class="stem" d="M100 505 C100 380 104 255 100 112"/>
+<path class="leaf" d="M98 365 C42 318 18 333 18 345 C45 381 75 386 98 365Z"/>
+<path class="leaf" d="M103 300 C145 245 179 257 181 270 C163 306 132 319 103 300Z"/>
+<g class="bloom">
+<path class="petal back" d="M100 115 C52 80 39 28 68 9 C91 16 101 63 100 115Z"/>
+<path class="petal back" d="M100 115 C149 80 163 28 133 9 C110 16 99 63 100 115Z"/>
+<path class="petal" d="M100 112 C43 126 3 95 15 65 C42 49 78 78 100 112Z"/>
+<path class="petal" d="M100 112 C157 126 197 95 185 65 C158 49 122 78 100 112Z"/>
+<path class="petal" d="M100 111 C65 155 69 194 99 201 C123 181 119 143 100 111Z"/>
+<path class="petal" d="M100 111 C135 155 131 194 101 201 C77 181 81 143 100 111Z"/>
+<path class="petal" d="M100 110 C81 63 87 21 100 13 C115 25 119 65 100 110Z"/>
+<path class="stamen" d="M98 113 L65 71 M100 113 L85 57 M102 113 L119 57 M103 113 L137 72"/>
+<circle class="dot" cx="65" cy="71" r="4"/><circle class="dot" cx="85" cy="57" r="4"/><circle class="dot" cx="119" cy="57" r="4"/><circle class="dot" cx="137" cy="72" r="4"/>
+</g></svg></div>
+</div>
+<i class="falling f1"></i><i class="falling f2"></i><i class="falling f3"></i><i class="falling f4"></i>
+<div class="words"><strong>I Love You, Stephen Moreau</strong><small>a little something, made with love ♡</small></div>
+</main></body></html>
